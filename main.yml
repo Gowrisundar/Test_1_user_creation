@@ -1,0 +1,9 @@
+---
+- name: user creation play
+  hosts: testing
+  become: true
+  tasks:
+    collections:
+      - rhel1.user1
+    roles:
+      - rhel1.user1.newuser
